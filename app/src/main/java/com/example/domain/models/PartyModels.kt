@@ -1,0 +1,122 @@
+package com.example.domain.models
+
+data class Customer(
+  val id: Long = 0L,
+  val customerName: String,
+  val phone: String? = null,
+  val alternatePhone: String? = null,
+  val email: String? = null,
+  val address: String? = null,
+  val city: String? = null,
+  val state: String? = null,
+  val pincode: String? = null,
+  val gstin: String? = null,
+  val openingBalancePaise: Long = 0L,
+  val currentBalancePaise: Long = 0L,
+  val creditLimitPaise: Long = 0L,
+  val notes: String? = null,
+  val remindersPaused: Boolean = false,
+  val excludedFromReminders: Boolean = false,
+  val isActive: Boolean = true,
+  val isDeleted: Boolean = false,
+  val createdAtMillis: Long = System.currentTimeMillis(),
+  val updatedAtMillis: Long = System.currentTimeMillis(),
+)
+
+data class CustomerAddress(
+  val id: Long = 0L,
+  val customerId: Long,
+  val addressType: String = "BILLING",
+  val addressLine: String,
+  val city: String? = null,
+  val state: String? = null,
+  val pincode: String? = null,
+  val isDefault: Boolean = false,
+  val createdAtMillis: Long = System.currentTimeMillis(),
+)
+
+data class CustomerLedgerEntry(
+  val id: Long = 0L,
+  val customerId: Long,
+  val entryType: LedgerEntryType,
+  val direction: LedgerDirection,
+  val amountPaise: Long,
+  val runningBalancePaise: Long,
+  val referenceType: String? = null,
+  val referenceId: Long? = null,
+  val referenceNumber: String? = null,
+  val idempotencyKey: String? = null,
+  val entryDateMillis: Long,
+  val notes: String? = null,
+  val createdAtMillis: Long = System.currentTimeMillis(),
+)
+
+data class Supplier(
+  val id: Long = 0L,
+  val supplierName: String,
+  val phone: String? = null,
+  val alternatePhone: String? = null,
+  val email: String? = null,
+  val address: String? = null,
+  val city: String? = null,
+  val state: String? = null,
+  val pincode: String? = null,
+  val gstin: String? = null,
+  val openingBalancePaise: Long = 0L,
+  val currentBalancePaise: Long = 0L,
+  val notes: String? = null,
+  val isActive: Boolean = true,
+  val isDeleted: Boolean = false,
+  val createdAtMillis: Long = System.currentTimeMillis(),
+  val updatedAtMillis: Long = System.currentTimeMillis(),
+)
+
+data class SupplierAddress(
+  val id: Long = 0L,
+  val supplierId: Long,
+  val addressType: String = "BILLING",
+  val addressLine: String,
+  val city: String? = null,
+  val state: String? = null,
+  val pincode: String? = null,
+  val isDefault: Boolean = false,
+  val createdAtMillis: Long = System.currentTimeMillis(),
+)
+
+data class SupplierLedgerEntry(
+  val id: Long = 0L,
+  val supplierId: Long,
+  val entryType: LedgerEntryType,
+  val direction: LedgerDirection,
+  val amountPaise: Long,
+  val runningBalancePaise: Long,
+  val referenceType: String? = null,
+  val referenceId: Long? = null,
+  val referenceNumber: String? = null,
+  val idempotencyKey: String? = null,
+  val entryDateMillis: Long,
+  val notes: String? = null,
+  val createdAtMillis: Long = System.currentTimeMillis(),
+)
+
+data class PaymentReminder(
+  val id: Long = 0L,
+  val customerId: Long,
+  val customerName: String = "",
+  val customerPhone: String? = null,
+  val invoiceId: Long? = null,
+  val invoiceNumber: String? = null,
+  val outstandingPaise: Long = 0L,
+  val scheduledAtMillis: Long,
+  val channel: ReminderChannel = ReminderChannel.NOTIFICATION,
+  val reminderType: String = "CUSTOM",
+  val status: ReminderStatus = ReminderStatus.SCHEDULED,
+  val message: String? = null,
+  val isPaused: Boolean = false,
+  val nextReminderAtMillis: Long? = null,
+  val idempotencyKey: String? = null,
+  val completedAtMillis: Long? = null,
+  val createdAtMillis: Long = System.currentTimeMillis(),
+  val updatedAtMillis: Long = System.currentTimeMillis(),
+)
+

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DKD Billing</string>
+    <string name="app_tagline">Business. Simplified.</string>
+    <string name="developer_credit">Made by Jagmohan Dhaked</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_billing">Billing</string>
+    <string name="nav_inventory">Inventory</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_more">More</string>
+    <string name="offline_badge">Offline • On-Device</string>
+    <string name="currency_badge">INR (₹) • IST</string>
+    <string name="onboarding_title">Built for Indian Business</string>
+    <string name="onboarding_subtitle">Fast, reliable billing and inventory that stays 100% on your device with zero internet dependency.</string>
+    <string name="onboarding_cta">Set Up Business Profile</string>
+    <string name="business_setup_title">Business Setup</string>
+    <string name="business_edit_title">Edit Business Profile</string>
+    <string name="save_profile">Save Business Profile</string>
+    <string name="skip_optional_hint">Optional fields can be skipped and updated later in Settings.</string>
+    <string name="label_business_name">Business Name *</string>
+    <string name="label_owner_name">Owner Name *</string>
+    <string name="label_phone">Phone Number *</string>
+    <string name="label_address">Business Address *</string>
+    <string name="label_gst_registered">GST Registered Business</string>
+    <string name="label_gstin">GSTIN (Optional)</string>
+    <string name="label_email">Business Email (Optional)</string>
+</resources>

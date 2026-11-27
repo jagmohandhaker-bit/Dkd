@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_orange">#FFFF6B00</color>
+    <color name="brand_orange_dark">#FFE65F00</color>
+    <color name="brand_black">#FF000000</color>
+    <color name="light_background">#FFF7F7F7</color>
+    <color name="dark_background">#FF101010</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
